@@ -2,7 +2,7 @@ __pycache__/
 archive/
 .omx/
 .clawd-agents/
-.github/
+/.github/
 # Claude Code local artifacts
 .claude/settings.local.json
 .claude/sessions/
